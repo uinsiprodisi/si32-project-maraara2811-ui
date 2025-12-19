@@ -1,0 +1,362 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+font-family: 'Segoe UI', Tahoma, sans-serif;
+background:#f6f9fd;
+color:#333;
+}
+
+
+/* HEADER */
+header{
+background:#071f8d;
+padding:15px 30px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+
+header h2{
+color:#3d40f0;
+font-size:24px;
+}
+
+
+nav a{
+    color:#1207aaf5;
+margin-left:15px;
+text-decoration:none;
+font-weight:500;
+}
+
+
+nav a:hover{
+text-decoration:underline;
+}
+
+
+/* MAIN CONTENT */
+main{
+padding:30px;
+min-height:80vh;
+}
+
+h3{
+margin-bottom:20px;
+}
+
+
+/* TABLE */
+table{
+width:100%;
+border-collapse:collapse;
+background:#4e59c2;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+table th{
+background:#2001ad;
+color:#0338e9;
+padding:12px;
+}
+
+table td{
+padding:10px;
+border-bottom:1px solid #1304f1;
+}
+
+
+table tr:hover{
+background:#5b71ec;
+}
+
+/* BUTTON & LINK */
+a.button, button{
+background:#5d5ae9;
+color:#340af0;
+padding:8px 15px;
+border:none;
+border-radius:4px;
+text-decoration:none;
+cursor:pointer;
+}
+
+
+a.button:hover, button:hover{
+background:#0ea3fa;
+}
+
+/* FORM */
+form{
+background:#3e7bff;
+padding:25px;
+width:400px;
+box-shadow:0 2px 8px rgba(18, 1, 92, 0.1);
+}
+
+
+form input{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #6a9cfa;
+border-radius:4px;
+}
+
+form input:focus{
+outline:none;
+border-color:#3469fc;
+}
+
+
+/* LOGIN PAGE */
+.login-container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+
+/* FOOTER */
+footer{
+background:#5658b4;
+color:#023768;
+text-align:center;
+padding:15px;
+}
+
+footer p{
+font-size:14px;
+}
+
+
+/* RESPONSIVE */
+@media(max-width:768px){
+header{
+flex-direction:column;
+align-items:flex-start;
+}
+
+
+nav{
+margin-top:10px;
+}
+
+
+form{
+width:100%;
+ }
+}
+
+/* =======================
+   HOME / HIGHLIGHT SECTION
+======================= */
+
+.highlight {
+    padding: 40px;
+    background: #4f8cfd;
+    text-align: center;
+}
+
+.highlight h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* GRID KOTAK */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* KOTAK CARD */
+.card {
+    background: #6a92ff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* FOTO */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.card h3 {
+    margin: 15px 0 10px;
+    color: #042bda;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    font-size: 14px;
+    color: #7a70ff;
+}
+   
+/* =========================
+   THEME BIRU GRADASI
+========================= */
+
+/* BACKGROUND HALAMAN */
+body {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #1565c0, #1e88e5);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h2 {
+  color: #ffffff;
+}
+
+nav a {
+  color: #e3f2fd;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* MAIN */
+main {
+  background: transparent;
+}
+
+/* =========================
+   HERO / DESKRIPSI ATAS
+========================= */
+.hero {
+  background: linear-gradient(135deg, #1e88e5, #42a5f5);
+  color: #0e0b0b;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  margin-bottom: 50px;
+}
+
+.hero p {
+  line-height: 1.8;
+  color: #070808;
+}
+
+/* BUTTON */
+a.button, button {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 10px 18px;
+}
+
+a.button:hover, button:hover {
+  background: linear-gradient(135deg, #1565c0, #2196f3);
+}
+
+/* =========================
+   SECTION HIGHLIGHT
+========================= */
+.highlight {
+  background: transparent;
+  padding: 40px 0;
+}
+
+.highlight h2 {
+  color: #0d47a1;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   GRID KOTAK (BOOK STYLE)
+========================= */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* CARD */
+.card {
+  background: linear-gradient(180deg, #ffffff, #e3f2fd);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 25px rgba(13,71,161,0.2);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(13,71,161,0.3);
+}
+
+/* FOTO */
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-bottom: 4px solid #1976d2;
+}
+
+/* JUDUL */
+.card h3 {
+  color: #0d47a1;
+  margin: 15px 10px 8px;
+}
+
+/* DESKRIPSI */
+.card p {
+  padding: 0 16px 20px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #37474f;
+}
+
+/* =========================
+   TABLE PRODUK (AMAN)
+========================= */
+table {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th {
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  color: #ffffff;
+}
+
+table tr:hover {
+  background: #e3f2fd;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background: linear-gradient(90deg, #0d47a1, #1565c0);
+  color: #e3f2fd;
+}
